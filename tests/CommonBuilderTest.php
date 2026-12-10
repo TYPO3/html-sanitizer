@@ -264,7 +264,7 @@ class CommonBuilderTest extends TestCase
         ];
         yield '#912' => [
             '<!---><p>',
-            '<!---&gt;&lt;p&gt;-->',
+            '<!----><p></p>',
         ];
         yield '#913' => [
             '<!---!><p>',
